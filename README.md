@@ -1,4 +1,4 @@
-# ⚽ AI Football Analytics
+# ⚽ AI Football Analytics (UNDER PROGRESS)
 
 An AI-powered football analytics platform designed to transform raw football data into meaningful insights, visualizations, and performance analysis.
 
